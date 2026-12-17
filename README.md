@@ -8,7 +8,7 @@ Anser-Gateway is a PHP coroutine API gateway for distributed transactions, built
 
 ## Requirements
 
-- PHP 8.2 with the `swow` extension (the `anser` launcher refuses to start without it)
+- PHP 8.1 or newer (the Docker image uses 8.2) with the `swow` extension (the `anser` launcher refuses to start without it)
 - Composer
 - Or Docker: the provided `Dockerfile` builds a `webdevops/php:8.2-alpine` image with the `swow`, `event`, `opcache` and `xdebug` extensions
 
